@@ -1,126 +1,210 @@
+# 📊 Data Structures Assignment 4
+
 <div align="center">
 
-# 📊 Data Structures Assignment 4
-**Python implementations of core data structures and algorithms.**
+### Python Implementations of Fundamental Data Structures & Algorithms
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://python.org)
-[![Assignment](https://img.shields.io/badge/Assignment-DS_Assign_4-brightgreen.svg)]()
-[![Status](https://img.shields.io/badge/Status-Completed-success.svg)]()
+[![DSA](https://img.shields.io/badge/Data%20Structures-Assignment%204-success.svg)]()
+[![Status](https://img.shields.io/badge/Status-Completed-brightgreen.svg)]()
 
 </div>
 
 ---
 
-## 👨‍🎓 Student Profile
+# 👩‍🎓 Student Information
 
-| Attribute | Details |
-| :--- | :--- |
-| **Name** | Harsh Dev Jha |
-| **Roll No.** | 2501010168 |
-| **Course** | Btech CSE Core |
-| **Section** | A |
-
----
-
-## 📑 Table of Contents
-- [Implemented Data Structures](#-implemented-data-structures)
-- [Project Structure](#-project-structure)
-- [Execution & Outputs](#-execution--outputs)
-- [Technical Insights](#-technical-insights)
+| Attribute       | Details          |
+| :-------------- | :--------------- |
+| **Name**        | Krishyangi Dixit |
+| **Roll Number** | 2501010156       |
+| **Course**      | B.Tech CSE Core  |
+| **Section**     | A                |
 
 ---
 
-## 🚀 Implemented Data Structures
+# 📚 Overview
 
-### 1️⃣ Binary Search Tree (BST)
-> A node-based binary tree data structure where each node has at most two child nodes, with left children containing values less than the parent and right children containing values greater than the parent.
-- **Operations Supported:** `insert`, `search`, `delete`, and `inorder` traversal.
-- **Location:** `BST/bst.py`
-
-### 2️⃣ Graph (Adjacency List)
-> A directed, weighted graph data structure implementation optimized for sparse graph operations.
-- **Features:** Breadth-First Search (BFS) and Depth-First Search (DFS) traversals.
-- **Location:** `Graph/graph.py`
-
-### 3️⃣ Standalone Traversals
-> Dedicated script demonstrating purely the logic for BFS and DFS graph search algorithms.
-- **Location:** `BFS_DFS/traversals.py`
-
-### 4️⃣ Hash Table
-> A robust dictionary-like structure using a custom hashing algorithm.
-- **Operations Supported:** `insert`, `retrieve`, `delete`.
-- **Collision Strategy:** Separate Chaining (resolves collisions by storing lists of key-value pairs at each hash index).
-- **Location:** `HashTable/hash_table.py`
+This repository contains Python implementations of important data structures and graph traversal algorithms covered in Data Structures coursework.
+The project demonstrates practical implementations, traversal techniques, searching mechanisms, and collision handling methods using clean and modular Python code.
 
 ---
 
-## 📂 Project Structure
+# 🚀 Implemented Modules
+
+## 1️⃣ Binary Search Tree (BST)
+
+A Binary Search Tree is a hierarchical data structure where:
+
+* Values smaller than the parent node are stored on the left.
+* Values greater than the parent node are stored on the right.
+
+### Features
+
+* Insert nodes
+* Search elements
+* Delete nodes
+* Inorder traversal
+
+### File Location
 
 ```text
-DS_Assign_4/
-├── BFS_DFS/
-│   └── traversals.py
-├── BST/
-│   └── bst.py
-├── Graph/
-│   └── graph.py
-└── HashTable/
-    └── hash_table.py
+BST/bst.py
+```
+
+### Time Complexity
+
+| Operation | Complexity       |
+| :-------- | :--------------- |
+| Insert    | O(log n) Average |
+| Search    | O(log n) Average |
+| Delete    | O(log n) Average |
+
+---
+
+## 2️⃣ Graph using Adjacency List
+
+This module implements a weighted directed graph using an adjacency list representation.
+
+### Features
+
+* Breadth First Search (BFS)
+* Depth First Search (DFS)
+* Efficient sparse graph storage
+
+### File Location
+
+```text
+Graph/graph.py
+```
+
+### Advantages of Adjacency List
+
+* Requires less memory for sparse graphs
+* Faster edge traversal
+* Better scalability compared to adjacency matrices
+
+---
+
+## 3️⃣ BFS & DFS Traversals
+
+This standalone implementation demonstrates the working logic of graph traversal algorithms.
+
+### Algorithms Included
+
+* BFS using Queue
+* DFS using Recursion
+
+### File Location
+
+```text
+BFS_DFS/traversals.py
 ```
 
 ---
 
-## 💻 Execution & Outputs
+## 4️⃣ Hash Table
 
-To test any of the data structures, run the respective Python script from the root directory. Below are the execution commands and their expected outputs.
+A custom hash table implementation that supports efficient key-value storage and retrieval.
 
-<details>
-<summary><b>1. Binary Search Tree (BST)</b> <i>(Click to expand)</i></summary>
+### Features
+
+* Insert operation
+* Retrieve operation
+* Delete operation
+* Collision handling using Separate Chaining
+
+### File Location
+
+```text
+HashTable/hash_table.py
+```
+
+### Collision Resolution
+
+Separate chaining stores multiple key-value pairs inside the same bucket when collisions occur.
+
+---
+
+# 📂 Project Structure
+
+```text
+DS_Assign_4/
+│
+├── BFS_DFS/
+│   └── traversals.py
+│
+├── BST/
+│   └── bst.py
+│
+├── Graph/
+│   └── graph.py
+│
+├── HashTable/
+│   └── hash_table.py
+│
+├── readme.md
+└── report.txt
+```
+
+---
+
+# 💻 Program Execution
+
+## ▶️ Run Binary Search Tree
 
 ```bash
 python BST/bst.py
 ```
-**Expected Output:**
+
+### Expected Output
+
 ```text
 BST inorder: [20, 30, 40, 50, 60, 70, 80]
 After delete 20 inorder: [30, 40, 50, 60, 70, 80]
 Search 60 exists: True
 ```
-</details>
 
-<details>
-<summary><b>2. Graph (BFS/DFS)</b> <i>(Click to expand)</i></summary>
+---
+
+## ▶️ Run Graph Traversal
 
 ```bash
 python Graph/graph.py
 ```
-**Expected Output:**
+
+### Expected Output
+
 ```text
 Graph BFS from A: ['A', 'B', 'C', 'D', 'E']
 Graph DFS from A: ['A', 'B', 'D', 'E', 'C']
 ```
-</details>
 
-<details>
-<summary><b>3. Traversals (Standalone Demo)</b> <i>(Click to expand)</i></summary>
+---
+
+## ▶️ Run Standalone BFS & DFS
 
 ```bash
 python BFS_DFS/traversals.py
 ```
-**Expected Output:**
+
+### Expected Output
+
 ```text
 BFS: ['A', 'B', 'C', 'D']
 DFS: ['A', 'B', 'D', 'C']
 ```
-</details>
 
-<details>
-<summary><b>4. Hash Table</b> <i>(Click to expand)</i></summary>
+---
+
+## ▶️ Run Hash Table
 
 ```bash
 python HashTable/hash_table.py
 ```
-**Expected Output:**
+
+### Expected Output
+
 ```text
 Get 6: six
 Delete 1: True
@@ -131,14 +215,59 @@ Get 1: None
 3: []
 4: []
 ```
-</details>
 
 ---
 
-## 📝 Technical Insights
+# 🧠 Technical Concepts Used
 
-* **Space Complexity of Graph:** By utilizing an **adjacency list**, the space complexity is kept at `O(V + E)` (Vertices + Edges), making it highly efficient compared to adjacency matrices (`O(V^2)`), especially for sparse graphs.
-* **Traversal Mechanics:** 
-  * **BFS** leverages a **Queue** (FIFO) to explore nodes level-by-level.
-  * **DFS** uses a **Stack** (LIFO, via recursion) to explore as deep as possible before backtracking.
-* **Hash Collision Handling:** Separate chaining prevents data loss during hash collisions. If two keys hash to the same bucket index `k`, they are both appended to a linked structure (a Python list here) at index `k`. This ensures deterministic retrieval at `O(1)` average time complexity.
+## 🔹 Breadth First Search (BFS)
+
+* Uses Queue (FIFO)
+* Traverses level-by-level
+* Useful for shortest path problems
+
+## 🔹 Depth First Search (DFS)
+
+* Uses Recursion / Stack (LIFO)
+* Explores deeply before backtracking
+* Useful in cycle detection and path traversal
+
+## 🔹 Binary Search Tree
+
+* Maintains sorted order
+* Efficient searching and insertion
+* Average time complexity remains logarithmic
+
+## 🔹 Hash Table
+
+* Provides fast lookup operations
+* Uses hashing to map keys to indices
+* Handles collisions using Separate Chaining
+
+---
+
+# 📈 Complexity Analysis
+
+| Data Structure | Operation     | Average Complexity |
+| :------------- | :------------ | :----------------- |
+| BST            | Search        | O(log n)           |
+| BST            | Insert        | O(log n)           |
+| Graph          | BFS/DFS       | O(V + E)           |
+| Hash Table     | Insert/Search | O(1)               |
+
+---
+
+# ✅ Conclusion
+
+This assignment demonstrates practical implementations of foundational Data Structures concepts using Python.
+The project focuses on modular code design, traversal algorithms, efficient storage mechanisms, and optimized searching techniques.
+
+---
+
+<div align="center">
+
+### ⭐ Data Structures Assignment 4
+
+Implemented with Python • Graphs • Trees • Hashing • Traversals
+
+</div>
